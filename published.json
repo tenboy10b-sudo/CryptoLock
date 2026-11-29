@@ -206,7 +206,12 @@
     "📂 Чому зникає місце на диску C:\\ без причини?",
     "💤 Режим сну vs вимкнення — що краще для ПК?"
   ],
-  "lock": null,
+  "lock": {
+    "execution_id": "d19d9dc8-4546-4875-a965-6889ff9eee40",
+    "type": "middle",
+    "started_at": "2026-11-29T10:01:02.018Z",
+    "expires_at": "2026-11-29T10:16:02.018Z"
+  },
   "pending": null,
   "last_message_id": 705,
   "engage_ab_index": 32,
