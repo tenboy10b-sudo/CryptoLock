@@ -180,14 +180,15 @@
     "how-to-map-network-drive-windows",
     "windows-defender-complete-guide",
     "how-to-disable-windows-update",
-    "how-to-create-strong-passwords-windows"
+    "how-to-create-strong-passwords-windows",
+    "how-to-enable-windows-subsystem-linux"
   ],
-  "count": 181,
+  "count": 182,
   "promo_index": 105,
   "last_post": {
-    "slug": "how-to-create-strong-passwords-windows",
-    "title": "How to Create Strong Passwords and Manage Them in Windows",
-    "time": "2026-11-28T08:01:27.230Z"
+    "slug": "how-to-enable-windows-subsystem-linux",
+    "title": "How to Install WSL 2 and Run Linux on Windows",
+    "time": "2026-11-29T08:01:25.333Z"
   },
   "engage_index": 81,
   "extra_index": 154,
@@ -205,22 +206,9 @@
     "📂 Чому зникає місце на диску C:\\ без причини?",
     "💤 Режим сну vs вимкнення — що краще для ПК?"
   ],
-  "lock": {
-    "execution_id": "3b027fd9-8199-450b-b0f9-070c9ee8e4ae",
-    "type": "content",
-    "started_at": "2026-11-29T08:01:14.842Z",
-    "expires_at": "2026-11-29T08:16:14.842Z"
-  },
-  "pending": {
-    "execution_id": "3b027fd9-8199-450b-b0f9-070c9ee8e4ae",
-    "type": "content",
-    "identifier": "how-to-enable-windows-subsystem-linux",
-    "payload": {
-      "text": "🐧 Як встановити WSL 2 і запустити Linux у Windows\n\nWSL 2 — це повноцінне ядро Linux всередині Windows. Ідеально для розробників та адміністраторів, які потребують Linux-інструменти без подвійного завантаження.\n\n**Швидке встановлення:**\n\n1️⃣ **Увімкніть WSL одною командою** (PowerShell від адміністратора):\n```\nwsl --install\n```\nЦе автоматично встановить Ubuntu за замовчуванням.\n\n2️⃣ **Оберіть дистрибутив** зі списку:\n```\nwsl --list --online\nwsl --install -d Debian\n```\n\n3️⃣ **Доступ до файлів Windows** з Linux:\nВаші диски доступні в `/mnt/c/`, `/mnt/d/` тощо. Зручно для роботи з проєктами!\n\n4️⃣ **Оновіть до WSL 2** (якщо потрібно):\n```\nwsl --set-default-version 2\nwsl --set-version Ubuntu 2\n```\n\n5️⃣ **Налаштуйте середовище**: встановіть git, docker, python — все працює як на нативному Linux, але з доступом до Windows-програм.\n\n**Бонус:** з WSL 2 можна навіть запускати GUI-додатки Linux (WSLg) на Windows 11!\n\nЦе ідеальне рішення для тестування, розробки та вивчення Linux без віртуалок.\n\n#Windows #WSL #Linux #DevOps"
-    },
-    "created_at": "2026-11-29T08:01:25.333Z"
-  },
-  "last_message_id": 704,
+  "lock": null,
+  "pending": null,
+  "last_message_id": 705,
   "engage_ab_index": 32,
   "poll_recent_topics": [
     "Який антивірус ви використовуєте на своєму Windows ПК?",
@@ -233,7 +221,7 @@
   "auditshield": {
     "v": 1,
     "seq": 3,
-    "posts_since": 21,
+    "posts_since": 22,
     "initialized_at": "2026-10-28T10:01:13.223Z",
     "last_published_at": "2026-11-21T10:01:01.069Z",
     "manual_last_at": null,
