@@ -206,33 +206,9 @@
     "📂 Чому зникає місце на диску C:\\ без причини?",
     "💤 Режим сну vs вимкнення — що краще для ПК?"
   ],
-  "lock": {
-    "execution_id": "d19d9dc8-4546-4875-a965-6889ff9eee40",
-    "type": "middle",
-    "started_at": "2026-11-29T10:01:02.018Z",
-    "expires_at": "2026-11-29T10:16:02.018Z"
-  },
-  "pending": {
-    "execution_id": "d19d9dc8-4546-4875-a965-6889ff9eee40",
-    "type": "middle",
-    "identifier": "auditshield:asp006:task-sched-nonms",
-    "payload": {
-      "text": "⏰ Програма може запускатися щоразу, коли ви вмикаєте Windows, і не бути в автозавантаженні: для цього існують заплановані завдання.\n\nАктивні завдання поза папкою Microsoft покаже одна команда в PowerShell:\n\n```\nGet-ScheduledTask | Where-Object { $_.State -ne 'Disabled' -and $_.TaskPath -notlike '\\Microsoft\\*' } | Select-Object TaskName, TaskPath\n```\n\nTaskName — назва завдання, TaskPath — де воно лежить у Планувальнику. Часто це оновлювачі програм і драйверів, тож саме завдання проблемою не є. Але якщо назва зовсім незнайома, з'ясуйте, звідки вона взялася.\n\nЦі завдання AuditShield Demo показує разом із записами автозапуску.\n\n🧰 Спробувати безкоштовний AuditShield Demo → [відкрити бота](https://t.me/AuditShield_01_Bot?start=a1_tc_auditshield_asp006)\n\n#windows #безпека"
-    },
-    "created_at": "2026-11-29T10:01:03.262Z",
-    "audit": {
-      "id": "asp006",
-      "angle": "task-sched-nonms",
-      "format": "quick",
-      "topic": "Заплановані завдання поза Microsoft",
-      "content_id": "asp006",
-      "cta_variant": 1,
-      "approved_version": "v1-2026-10-27",
-      "text_sha": "58c76d35c379301e",
-      "selected_at": "2026-11-29T10:01:03.211Z"
-    }
-  },
-  "last_message_id": 705,
+  "lock": null,
+  "pending": null,
+  "last_message_id": 706,
   "engage_ab_index": 32,
   "poll_recent_topics": [
     "Який антивірус ви використовуєте на своєму Windows ПК?",
@@ -244,15 +220,16 @@
   ],
   "auditshield": {
     "v": 1,
-    "seq": 3,
-    "posts_since": 22,
+    "seq": 4,
+    "posts_since": 0,
     "initialized_at": "2026-10-28T10:01:13.223Z",
-    "last_published_at": "2026-11-21T10:01:01.069Z",
+    "last_published_at": "2026-11-29T10:01:04.781Z",
     "manual_last_at": null,
     "used_ids": [
       "asp001",
       "asp003",
-      "asp005"
+      "asp005",
+      "asp006"
     ],
     "history": [
       {
@@ -295,6 +272,20 @@
         "selected_at": "2026-11-21T10:00:59.679Z",
         "published_at": "2026-11-21T10:01:01.069Z",
         "message_id": 682,
+        "status": "published"
+      },
+      {
+        "id": "asp006",
+        "angle": "task-sched-nonms",
+        "format": "quick",
+        "topic": "Заплановані завдання поза Microsoft",
+        "content_id": "asp006",
+        "cta_variant": 1,
+        "approved_version": "v1-2026-10-27",
+        "text_sha": "58c76d35c379301e",
+        "selected_at": "2026-11-29T10:01:03.211Z",
+        "published_at": "2026-11-29T10:01:04.781Z",
+        "message_id": 706,
         "status": "published"
       }
     ]
