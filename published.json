@@ -211,7 +211,15 @@
     "started_at": "2026-11-29T08:01:14.842Z",
     "expires_at": "2026-11-29T08:16:14.842Z"
   },
-  "pending": null,
+  "pending": {
+    "execution_id": "3b027fd9-8199-450b-b0f9-070c9ee8e4ae",
+    "type": "content",
+    "identifier": "how-to-enable-windows-subsystem-linux",
+    "payload": {
+      "text": "🐧 Як встановити WSL 2 і запустити Linux у Windows\n\nWSL 2 — це повноцінне ядро Linux всередині Windows. Ідеально для розробників та адміністраторів, які потребують Linux-інструменти без подвійного завантаження.\n\n**Швидке встановлення:**\n\n1️⃣ **Увімкніть WSL одною командою** (PowerShell від адміністратора):\n```\nwsl --install\n```\nЦе автоматично встановить Ubuntu за замовчуванням.\n\n2️⃣ **Оберіть дистрибутив** зі списку:\n```\nwsl --list --online\nwsl --install -d Debian\n```\n\n3️⃣ **Доступ до файлів Windows** з Linux:\nВаші диски доступні в `/mnt/c/`, `/mnt/d/` тощо. Зручно для роботи з проєктами!\n\n4️⃣ **Оновіть до WSL 2** (якщо потрібно):\n```\nwsl --set-default-version 2\nwsl --set-version Ubuntu 2\n```\n\n5️⃣ **Налаштуйте середовище**: встановіть git, docker, python — все працює як на нативному Linux, але з доступом до Windows-програм.\n\n**Бонус:** з WSL 2 можна навіть запускати GUI-додатки Linux (WSLg) на Windows 11!\n\nЦе ідеальне рішення для тестування, розробки та вивчення Linux без віртуалок.\n\n#Windows #WSL #Linux #DevOps"
+    },
+    "created_at": "2026-11-29T08:01:25.333Z"
+  },
   "last_message_id": 704,
   "engage_ab_index": 32,
   "poll_recent_topics": [
