@@ -207,7 +207,12 @@
     "💤 Режим сну vs вимкнення — що краще для ПК?",
     "🔄 Чеклист: Щомісячне обслуговування ПК"
   ],
-  "lock": null,
+  "lock": {
+    "execution_id": "30e76e55-8044-490e-81c1-4d7780ce7ca8",
+    "type": "middle",
+    "started_at": "2026-11-30T10:01:02.787Z",
+    "expires_at": "2026-11-30T10:16:02.787Z"
+  },
   "pending": null,
   "last_message_id": 708,
   "engage_ab_index": 32,
