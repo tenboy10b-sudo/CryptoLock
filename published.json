@@ -213,7 +213,24 @@
     "started_at": "2026-11-30T10:01:02.787Z",
     "expires_at": "2026-11-30T10:16:02.787Z"
   },
-  "pending": null,
+  "pending": {
+    "execution_id": "30e76e55-8044-490e-81c1-4d7780ce7ca8",
+    "type": "middle",
+    "identifier": "engage-ab-poll:32",
+    "payload": {
+      "poll": {
+        "question": "Як часто ви робите резервні копії важливих файлів з вашого ПК?",
+        "options": [
+          "Щодня автоматично",
+          "Раз на тиждень/місяць",
+          "Іноді вручну",
+          "Не роблю взагалі"
+        ],
+        "isQuiz": false
+      }
+    },
+    "created_at": "2026-11-30T10:01:06.708Z"
+  },
   "last_message_id": 708,
   "engage_ab_index": 32,
   "poll_recent_topics": [
