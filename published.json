@@ -181,14 +181,15 @@
     "windows-defender-complete-guide",
     "how-to-disable-windows-update",
     "how-to-create-strong-passwords-windows",
-    "how-to-enable-windows-subsystem-linux"
+    "how-to-enable-windows-subsystem-linux",
+    "yak-pryskoryt-zavantazhennya-brauzera"
   ],
-  "count": 182,
+  "count": 183,
   "promo_index": 105,
   "last_post": {
-    "slug": "how-to-enable-windows-subsystem-linux",
-    "title": "How to Install WSL 2 and Run Linux on Windows",
-    "time": "2026-11-29T08:01:25.333Z"
+    "slug": "yak-pryskoryt-zavantazhennya-brauzera",
+    "title": "Браузер гальмує в Windows: як прискорити Chrome, Edge і Firefox",
+    "time": "2026-11-30T08:01:18.293Z"
   },
   "engage_index": 81,
   "extra_index": 155,
@@ -206,22 +207,9 @@
     "💤 Режим сну vs вимкнення — що краще для ПК?",
     "🔄 Чеклист: Щомісячне обслуговування ПК"
   ],
-  "lock": {
-    "execution_id": "822fff04-2135-4235-9ff6-43d664b8cca9",
-    "type": "content",
-    "started_at": "2026-11-30T08:01:07.291Z",
-    "expires_at": "2026-11-30T08:16:07.291Z"
-  },
-  "pending": {
-    "execution_id": "822fff04-2135-4235-9ff6-43d664b8cca9",
-    "type": "content",
-    "identifier": "yak-pryskoryt-zavantazhennya-brauzera",
-    "payload": {
-      "text": "🚀 **Браузер гальмує? Прискорюємо Chrome, Edge і Firefox**\n\nЯкщо браузер працює повільно, не поспішайте його переустановлювати. Ось що реально допомагає:\n\n**1. Очистіть кеш і cookies**\nCtrl+Shift+Del → виберіть \"Весь час\" → очистіть кеш, cookies та історію. Робіть це раз на місяць.\n\n**2. Вимкніть зайві розширення**\nПерейдіть у chrome://extensions або edge://extensions. Залиште тільки те, чим реально користуєтесь. Кожне розширення — це додаткове навантаження на RAM.\n\n**3. Увімкніть апаратне прискорення**\nНалаштування → Система → увімкніть \"Використовувати апаратне прискорення\". Це розвантажить процесор.\n\n**4. Оптимізуйте DNS**\nУвімкніть DNS-prefetch у chrome://flags або about:config (Firefox). Це прискорює завантаження сайтів.\n\n**5. Обмежте споживання пам'яті (Chrome/Edge)**\nЗапустіть браузер з параметром через ярлик:\n```\n--max-old-space-size=512\n```\n\n**Бонус:** У Windows очистіть DNS-кеш командою:\n```\nipconfig /flushdns\n```\n\nЦі прості кроки можуть прискорити браузер на 30-50%. Перевірте самі! 💪\n\n#Windows #браузер #продуктивність #tips"
-    },
-    "created_at": "2026-11-30T08:01:18.293Z"
-  },
-  "last_message_id": 707,
+  "lock": null,
+  "pending": null,
+  "last_message_id": 708,
   "engage_ab_index": 32,
   "poll_recent_topics": [
     "Який антивірус ви використовуєте на своєму Windows ПК?",
@@ -234,7 +222,7 @@
   "auditshield": {
     "v": 1,
     "seq": 4,
-    "posts_since": 1,
+    "posts_since": 2,
     "initialized_at": "2026-10-28T10:01:13.223Z",
     "last_published_at": "2026-11-29T10:01:04.781Z",
     "manual_last_at": null,
