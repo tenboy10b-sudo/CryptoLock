@@ -207,12 +207,7 @@
     "🔄 Чеклист: Щомісячне обслуговування ПК",
     "🔊 Звук пропав після оновлення Windows — як повернути?"
   ],
-  "lock": {
-    "execution_id": "61fdf188-534c-4b1e-b4c5-0baaca437d09",
-    "type": "extra",
-    "started_at": "2026-12-23T16:00:41.776Z",
-    "expires_at": "2026-12-23T16:15:41.776Z"
-  },
+  "lock": null,
   "pending": null,
   "last_message_id": 710,
   "engage_ab_index": 33,
